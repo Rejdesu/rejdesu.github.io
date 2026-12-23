@@ -1,2 +1,2 @@
 <h1 align="center">Hi, I'm Rej</h1>
-<h3 align="center"><p align="center"> <img width="232" height="256" src="https://cdn.discordapp.com/attachments/547262490493321267/1100701119937785937/emoji.gif"> </p> <p align="center"> 🌱 im a beginner developer </p> <p align="center"> 📖 i want to learn css, python, and javascript </p></h3>
+<h3 align="center"><p align="center"> <img width="232" height="256" src="https://camo.githubusercontent.com/38deb40bd729779452774d6e375e263c57d267252cde5570567ecaf2b3b38792/68747470733a2f2f66696c65732e636174626f782e6d6f652f7179757372762e6a7067"> </p> <p align="center"> 🌱 im a beginner developer </p> <p align="center"> 📖 i want to learn css, python, and javascript </p></h3>
